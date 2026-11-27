@@ -24,10 +24,10 @@ There are two sketches:
 | OLED pin | Arduino pin |
 | --- | --- |
 | GND | GND |
-| VCC | 5V (via the breadboard + rail) |
+| VCC | 5V  |
 | SCK | D13 |
 | SDA (this is MOSI) | D11 |
-| RES | D6 |
+| RES | D4 |
 | DC | D8 |
 | CS | D10 |
 
